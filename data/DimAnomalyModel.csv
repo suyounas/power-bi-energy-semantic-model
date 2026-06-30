@@ -1,0 +1,6 @@
+ModelKey,ModelCode,ModelName,ModelFamily,Precision,Recall,F1Score,IsBestPerformer
+1,LSTM_AE,LSTM Autoencoder,Deep Learning,0.8,0.027,0.052,False
+2,TRANSFORMER,Transformer Encoder,Deep Learning,0.486,0.066,0.117,False
+3,ISOFOREST,Isolation Forest,Classical ML,0.35,0.633,0.452,True
+4,DBSCAN,DBSCAN,Classical ML,0.183,0.3,0.225,False
+5,ZSCORE,Rolling Z-score,Statistical,0.0,0.0,0.0,False

@@ -1,0 +1,3 @@
+CommodityKey,CommodityCode,CommodityName,Category,Unit,Exchange,Region
+1,WTI,WTI Crude Oil,Oil,USD/barrel,NYMEX,North America
+2,HH,Henry Hub Natural Gas,Natural Gas,USD/MMBtu,NYMEX,North America

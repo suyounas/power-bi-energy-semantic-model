@@ -1,0 +1,16 @@
+# Power BI
+*.pbix
+~$*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Python (if any helper scripts are added later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
