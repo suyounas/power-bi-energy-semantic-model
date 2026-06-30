@@ -127,15 +127,9 @@ Before considering it interview-ready, check:
 
 ---
 
-## What to Say in Interview About This Project
+## Next Steps
 
-> "I wanted to close a specific gap before applying for the SSE Lead Data Analyst role —
-> Power BI semantic modelling. I took the energy market dataset from my own anomaly
-> detection research and built a proper star schema around it: two fact tables at
-> different grains, three dimension tables, documented relationships, and about fifteen
-> DAX measures including time intelligence. It's on GitHub with a full write-up of the
-> design decisions — for example why I split the price data and the model predictions
-> into separate fact tables rather than one wide table, and how I handled the
-> evaluation-only anomaly label so it doesn't quietly reintroduce supervision into an
-> unsupervised research pipeline. It's a small model, but it's built the way I'd want a
-> production model built — documented, with clear grain decisions, and ready to scale."
+Once the model is built and validated, consider extending it with additional report
+pages, more advanced DAX patterns (e.g. `RANKX` for model leaderboards, or `TREATAS`
+for virtual relationships), or connecting it to a live-refreshing data source rather
+than static CSVs.
